@@ -21,7 +21,6 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -98,7 +97,8 @@ int main(void)
   while (1)
   {
     /* USER CODE END WHILE */
-
+	  HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
+	  	  HAL_Delay(500); // 500 ms delay (1 Hz blink rate: 500 ms on, 500 ms off)
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
